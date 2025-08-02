@@ -1,0 +1,56 @@
+body{
+	background-image: url();
+	background-size: cover;
+	background-attachment: fixed;
+
+}
+table{
+	font-family: verdana;
+	font-size: 10px;
+	font-weight: normal;
+	text-align: center;
+
+	clear: left;
+	margin: 0px auto;
+	margin-bottom: 0px;
+	border-collapse: collapse;
+}
+
+table.produk{
+	margin-top: 0px;
+	border-spacing: 20px;
+	border-collapse: separate;
+}
+
+td.produk{
+	width: 300px;
+	text-align: center;
+}
+label{
+	white-space: nowrap;
+}
+caption{
+	font-size: 12px;
+	font-weight: bold;
+	color: darkviolet;
+	padding: 8px;
+	margin-top: 5px;
+}
+
+td,th{
+	padding: 8px;
+	border: 2px solid black;
+}
+
+tr:nth-child(odd){
+	background-color: moccasin;
+}
+tr:nth-child(even){
+	background-color: papayawhip;
+}
+
+th{
+	font-weight: bold;
+	color: white;
+	background-color: darkolivegreen;
+}
